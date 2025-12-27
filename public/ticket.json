@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1001,
+        "title": "Login issue",
+        "description": "User is unable to log in even after entering the correct email and password. The issue seems to persist across multiple browsers and devices.",
+        "customer": "Bithi",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-20"
+    },
+    {
+        "id": 1002,
+        "title": "Payment not processed",
+        "description": "Customer tried to pay using a credit card, but the payment gateway froze during checkout and no confirmation was received. The transaction may be stuck.",
+        "customer": "Sreeja",
+        "priority": "Critical",
+        "status": "In Progress",
+        "createdAt": "2025-09-19"
+    },
+    {
+        "id": 1003,
+        "title": "Slow website",
+        "description": "The website homepage is taking more than 15 seconds to load on both desktop and mobile. Images and scripts are loading very slowly, affecting user experience.",
+        "customer": "Priya",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-18"
+    },
+    {
+        "id": 1004,
+        "title": "Email not received",
+        "description": "Customer successfully placed an order, but no confirmation email was sent. The issue has been reported multiple times and needs urgent attention.",
+        "customer": "Nusrat",
+        "priority": "Low",
+        "status": "In Progress",
+        "createdAt": "2025-09-18"
+    },
+    {
+        "id": 1005,
+        "title": "Profile picture upload failed",
+        "description": "When uploading a profile picture, the system shows an error message and does not save the image. The issue occurs with both JPG and PNG formats.",
+        "customer": "Sourav",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-17"
+    },
+    {
+        "id": 1006,
+        "title": "Order missing",
+        "description": "Customer cannot find their most recent order in the account history. The payment was successful, but the order details are not being displayed.",
+        "customer": "Jakir",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-17"
+    },
+    {
+        "id": 1007,
+        "title": "Cart not updating",
+        "description": "Items added to the shopping cart are not showing up. Even after refreshing the page, the cart remains empty and checkout cannot be completed.",
+        "customer": "Ananya",
+        "priority": "Critical",
+        "status": "In Progress",
+        "createdAt": "2025-09-16"
+    },
+    {
+        "id": 1008,
+        "title": "App crash on Android",
+        "description": "The mobile app crashes every time it is opened on Android 12 devices. Users report being unable to proceed past the splash screen.",
+        "customer": "Hasan",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-15"
+    },
+    {
+        "id": 1009,
+        "title": "Search not working",
+        "description": "When searching for products, no results are displayed even for common keywords. This issue is preventing customers from finding and purchasing items.",
+        "customer": "Sneha",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2025-09-14"
+    },
+    {
+        "id": 1010,
+        "title": "Refund delayed",
+        "description": "Customer has been waiting for a refund for over 10 business days. The refund process has not been completed even though the request was approved.",
+        "customer": "Shakib",
+        "priority": "Medium",
+        "status": "In Progress",
+        "createdAt": "2025-09-13"
+    },
+    {
+        "id": 1011,
+        "title": "Notification bug",
+        "description": "Push notifications are not being delivered on iOS devices. Customers are missing important updates like order confirmations and shipping alerts.",
+        "customer": "Rohit",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2025-09-12"
+    },
+    {
+        "id": 1012,
+        "title": "Broken link",
+        "description": "The Help Center link in the footer redirects to a 404 error page. Customers cannot access the support documentation they need.",
+        "customer": "Jahanara",
+        "priority": "Low",
+        "status": "Open",
+        "createdAt": "2025-09-11"
+    },
+    {
+        "id": 1013,
+        "title": "UI glitch",
+        "description": "The dashboard layout breaks when viewed on smaller screen sizes. Some buttons overlap, making the interface difficult to use on mobile.",
+        "customer": "Vikram",
+        "priority": "Medium",
+        "status": "Open",
+        "createdAt": "2025-09-10"
+    },
+    {
+        "id": 1014,
+        "title": "Password reset failed",
+        "description": "When trying to reset the password, the reset link sent via email does not work. Users are stuck and unable to regain access to their accounts.",
+        "customer": "Farzana",
+        "priority": "High",
+        "status": "Open",
+        "createdAt": "2025-09-09"
+    }
+]
